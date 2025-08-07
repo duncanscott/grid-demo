@@ -1,4 +1,16 @@
 import Image from "next/image";
+import { DataEditor, GridCellKind, GridColumn } from "glide-data-grid";
+
+const columns: GridColumn[] = [
+  { title: "Name", width: 150 },
+  { title: "Age", width: 100 },
+];
+
+const data = [
+  ["Alice", 30],
+  ["Bob", 25],
+];
+
 
 export default function Home() {
   return (
